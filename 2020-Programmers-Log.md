@@ -1,4 +1,4 @@
-### ## # Bedford Express Update Log:
+### ## # Bedford Express 2020 Log:
 
 **1-7-2020:** Downloaded Labview for 2020, Ran 2019 Robot.
 
