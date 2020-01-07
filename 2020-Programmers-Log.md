@@ -1,8 +1,13 @@
 ### ## # Bedford Express 2020 Log:
 
-**1-7-2020:** Downloaded Labview for 2020, Ran 2019 Robot.
+**1-6-2020:** Downloaded Labview for 2020, Ran 2019 Robot.
 
 Next Practice Plan: _Map out code for the season begin color sensor._
+
+***
+
+**1-7-2020:**
+Next Practice Plan: _
 
 ***
 
