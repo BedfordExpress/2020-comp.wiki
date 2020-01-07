@@ -7,6 +7,7 @@ Next Practice Plan: _Map out code for the season begin color sensor._
 ***
 
 **1-7-2020:**
+
 Next Practice Plan: _
 
 ***
