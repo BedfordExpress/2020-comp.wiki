@@ -1,4 +1,4 @@
-### ## # Bedford Express 2020 Log:
+### Bedford Express 2020 Log:
 
 ***
 
