@@ -8,9 +8,9 @@ Next Practice Plan: _Map out code for the season begin color sensor._
 
 ***
 
-**1-7-2020:**
+**1-7-2020:** Programmed a working color sensor, Able to pick out all 4 colors, Mapped out code.
 
-Next Practice Plan: _
+Next Practice Plan: _Fix last years drive_
 
 ***
 
